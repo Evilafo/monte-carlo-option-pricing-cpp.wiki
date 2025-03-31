@@ -1,9 +1,3 @@
-#### **Page 1 : Introduction**
-Dans cette page, vous présenterez brièvement le projet.
-
-**Exemple de contenu pour `Introduction.md`** :
-
-```markdown
 # Introduction
 
 Ce projet implémente la méthode de Monte Carlo pour le **pricing d'options européennes** en utilisant le langage **C++**. L'objectif est de calculer le prix d'une option **Call** européenne en simulant plusieurs trajectoires de prix d'actifs sous-jacents selon un modèle de **mouvement brownien géométrique**.
@@ -16,14 +10,9 @@ Le projet a pour objectif de démontrer l'utilisation de la méthode de Monte Ca
 
 Le programme simule des trajectoires de prix d'actifs et calcule le **payoff** de l'option (la différence entre le prix de l'actif sous-jacent et le prix d'exercice, si celui-ci est positif). Ensuite, le programme retourne le prix moyen de l'option sur un grand nombre de simulations.
 
-```
 
-#### **Page 2 : Prérequis**
-Cette page expliquera les prérequis pour utiliser le projet.
 
-**Exemple de contenu pour `Prérequis.md`** :
-
-```markdown
+---
 # Prérequis
 
 Avant de commencer à utiliser ce projet, vous devez avoir installé certains outils et logiciels sur votre machine.
@@ -49,14 +38,10 @@ brew install cmake
 ```
 
 Si vous êtes sur une autre plateforme, vous pouvez télécharger **CMake** depuis le site officiel : [https://cmake.org/download/](https://cmake.org/download/).
-```
 
-#### **Page 3 : Installation**
-Sur cette page, vous expliquerez comment installer et configurer le projet.
 
-**Exemple de contenu pour `Installation.md`** :
 
-```markdown
+---
 # Installation
 
 Voici les étapes pour installer et configurer le projet sur votre machine.
@@ -96,14 +81,9 @@ make
 ```
 
 Cela générera l'exécutable `monte_carlo_option_pricing` dans le répertoire `build`.
-```
 
-#### **Page 4 : Compilation**
-Expliquez en détail comment compiler le projet et résoudre d'éventuels problèmes.
 
-**Exemple de contenu pour `Compilation.md`** :
-
-```markdown
+---
 # Compilation
 
 ### 1. Configuration du projet avec CMake
@@ -128,14 +108,8 @@ Cela créera l'exécutable `monte_carlo_option_pricing` dans le répertoire `bui
 
 Si vous obtenez une erreur indiquant que `cmake` n'est pas trouvé, vous devrez peut-être installer CMake ou vérifier votre variable d'environnement `PATH`.
 
-```
 
-#### **Page 5 : Utilisation**
-Donnez des instructions sur la manière d'utiliser le programme après l'avoir compilé.
-
-**Exemple de contenu pour `Utilisation.md`** :
-
-```markdown
+---
 # Utilisation
 
 Une fois que le projet est compilé, vous pouvez exécuter l'exécutable `monte_carlo_option_pricing` pour estimer le prix d'une option européenne.
@@ -161,14 +135,8 @@ Vous pouvez ajuster les paramètres suivants dans le fichier `src/main.cpp` :
 - **T** : Le temps jusqu'à l'échéance de l'option en années (par défaut : 1).
 - **num_simulations** : Le nombre de simulations de Monte Carlo (par défaut : 100 000).
 
-```
 
-#### **Page 6 : Structure du projet**
-Décrivez la structure du projet et l'objectif de chaque fichier.
-
-**Exemple de contenu pour `Structure_du_projet.md`** :
-
-```markdown
+---
 # Structure du projet
 
 Voici une explication de la structure du projet et des principaux fichiers :
@@ -186,5 +154,5 @@ monte-carlo-option-pricing/
 - **CMakeLists.txt** : Contient les instructions nécessaires à la compilation avec CMake.
 - **main.cpp** : Contient le code principal qui effectue la simulation de Monte Carlo pour le pricing de l'option.
 - **option_pricing.hpp** : Déclarations des fonctions pour simuler les prix d'actifs et calculer les payoffs d'options.
-```
+
 
