@@ -1,4 +1,3 @@
-```markdown
 # Compilation
 
 ## 1. Configuration du projet avec CMake
